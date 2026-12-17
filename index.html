@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#6d4bb3">
+<title>آینه درون | سفری به دنیای خودشناسی</title>
+<meta name="description" content="با آزمون‌های سرگرم‌کننده و آموزشی آینه درون، فرصت تازه‌ای برای شناخت بهتر خودت پیدا کن.">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap');
+:root{--purple:#6d4bb3;--deep:#39245f;--lilac:#eee7fa;--gold:#d8b66a;--ink:#30283b;--muted:#756d80;--white:#fff;--bg:#faf8fd}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Vazirmatn,Tahoma,sans-serif;line-height:1.9}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:5;background:#ffffffed;backdrop-filter:blur(12px);border-bottom:1px solid #eee8f5}.nav{height:74px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-size:1.35rem;font-weight:800;color:var(--deep)}.brand span{color:var(--gold)}.navlinks{display:flex;gap:24px;color:var(--muted);font-size:.94rem}.navlinks a:hover{color:var(--purple)}
+.btn{display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:14px;padding:11px 22px;background:var(--purple);color:white;font:inherit;font-weight:700;cursor:pointer;transition:.2s}.btn:hover{background:var(--deep);transform:translateY(-1px)}.btn.secondary{background:white;color:var(--purple);border:1px solid #ded2f0}
+.hero{padding:76px 0 64px;background:radial-gradient(circle at 15% 15%,#f2e8ff,transparent 34%),linear-gradient(135deg,#fbf9ff,#f0eafa)}.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:38px}.eyebrow{color:var(--purple);font-weight:700}.hero h1{font-size:clamp(2rem,4vw,3.35rem);line-height:1.45;margin:10px 0 18px;color:var(--deep)}.hero p{color:var(--muted);max-width:620px}.hero-art{min-height:290px;border-radius:38px;background:linear-gradient(145deg,#8c70c7,#4d347e);display:grid;place-items:center;color:#fff;box-shadow:0 25px 60px #54358a30;position:relative;overflow:hidden}.hero-art:before,.hero-art:after{content:"";position:absolute;border:1px solid #ffffff50;border-radius:50%;width:240px;height:240px}.hero-art:after{width:170px;height:170px}.mirror{font-size:5rem;z-index:1}.hero-art small{position:absolute;bottom:28px;z-index:1;color:#f6e8bd}
+section{padding:66px 0}.section-head{text-align:center;margin-bottom:32px}.section-head h2{color:var(--deep);font-size:2rem;margin:0 0 8px}.section-head p{color:var(--muted);margin:0}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.test-card{background:white;border:1px solid #eee8f5;border-radius:22px;padding:23px;box-shadow:0 8px 26px #39245f08;display:flex;flex-direction:column;min-height:255px}.test-card .symbol{font-size:1.8rem;width:54px;height:54px;display:grid;place-items:center;background:var(--lilac);border-radius:16px}.test-card h3{margin:12px 0 4px;color:var(--deep)}.test-card p{color:var(--muted);font-size:.92rem;margin:0 0 12px}.price{font-weight:800;color:var(--purple);margin-top:auto;padding:8px 0}.test-card button{width:100%}
+.bundle{background:linear-gradient(120deg,#45306e,#7657ad);color:white;border-radius:28px;padding:34px;display:flex;align-items:center;justify-content:space-between;gap:24px}.bundle h2{margin:0 0 5px}.bundle p{margin:0;color:#e8ddf8}.bundle .btn{background:#e6c982;color:#382550;white-space:nowrap}
+.about{background:#f1ebfa}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:center}.about h2{color:var(--deep)}.about p{color:var(--muted)}
+footer{background:#2f2148;color:#eee5fb;padding:30px 0;text-align:center}footer p{margin:4px 0;color:#cfc2e2;font-size:.9rem}
+.modal{position:fixed;inset:0;background:#21152dcc;z-index:10;display:none;align-items:center;justify-content:center;padding:18px}.modal.open{display:flex}.dialog{width:min(600px,100%);background:white;border-radius:24px;padding:26px;max-height:90vh;overflow:auto}.dialog h2{color:var(--deep);margin-top:0}.question{padding:15px 0;border-bottom:1px solid #eee}.option{display:block;padding:9px 12px;margin:8px 0;border:1px solid #e8e1f0;border-radius:12px;cursor:pointer}.option:has(input:checked){border-color:var(--purple);background:#f4effb}.notice{font-size:.82rem;color:var(--muted);background:#f7f4fb;padding:12px;border-radius:12px}
+@media(max-width:800px){.hero-grid,.about-grid{grid-template-columns:1fr}.hero-art{min-height:220px}.cards{grid-template-columns:repeat(2,1fr)}.navlinks{gap:12px;font-size:.82rem}.nav .btn{display:none}}
+@media(max-width:540px){.cards{grid-template-columns:1fr}.navlinks{display:none}.hero{padding:48px 0}.bundle{align-items:flex-start;flex-direction:column}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><a class="brand" href="#">آینه <span>درون</span></a><nav class="navlinks"><a href="#tests">آزمون‌ها</a><a href="#bundle">پکیج‌ها</a><a href="#about">درباره ما</a></nav><a class="btn" href="#tests">شروع خودشناسی</a></div></header>
+<main>
+<section class="hero"><div class="wrap hero-grid"><div><div class="eyebrow">گاهی پاسخ‌ها درون خود ما هستند</div><h1>خودت را بهتر بشناس؛<br>با آینه درون</h1><p>با آزمون‌های جذاب و آموزشی، به علایق، ویژگی‌ها و الگوهای رفتاری خودت از زاویه‌ای تازه نگاه کن. هر قدم کوچک، شروعی برای شناخت بیشتر است.</p><a class="btn" href="#tests">دیدن آزمون‌ها</a></div><div class="hero-art" aria-label="تصویر نمادین آینه"><div class="mirror">✧</div><small>نگاهی تازه به دنیای درون</small></div></div></section>
+<section id="tests"><div class="wrap"><div class="section-head"><h2>آزمون‌های آینه درون</h2><p>موضوع مورد علاقه‌ات را انتخاب کن و سفر شناخت خودت را آغاز کن.</p></div><div class="cards">
+<article class="test-card"><div class="symbol">🪞</div><h3>شخصیت‌شناسی من</h3><p>نگاهی سرگرم‌کننده به ترجیحات و شیوه تعامل تو با جهان.</p><div class="price">۷۹٬۰۰۰ تومان</div><button class="btn" onclick="openQuiz()">شروع آزمون نمونه</button></article>
+<article class="test-card"><div class="symbol">🌱</div><h3>کودک درون</h3><p>تأملی درباره نیازها، بازیگوشی و بخش لطیف وجودت.</p><div class="price">۶۹٬۰۰۰ تومان</div><button class="btn secondary" onclick="comingSoon()">به‌زودی</button></article>
+<article class="test-card"><div class="symbol">💡</div><h3>کشف استعدادها</h3><p>کمک به پیدا کردن علاقه‌ها و توانمندی‌هایی که می‌توانی پرورش دهی.</p><div class="price">۸۹٬۰۰۰ تومان</div><button class="btn secondary" onclick="comingSoon()">به‌زودی</button></article>
+<article class="test-card"><div class="symbol">💗</div><h3>هوش هیجانی</h3><p>تمرینی برای فکر کردن به شناخت و مدیریت احساسات.</p><div class="price">۷۹٬۰۰۰ تومان</div><button class="btn secondary" onclick="comingSoon()">به‌زودی</button></article>
+<article class="test-card"><div class="symbol">🤝</div><h3>سبک روابط عاطفی</h3><p>نگاهی تأملی به نیازها و ترجیحات تو در رابطه‌ها.</p><div class="price">۸۹٬۰۰۰ تومان</div><button class="btn secondary" onclick="comingSoon()">به‌زودی</button></article>
+<article class="test-card"><div class="symbol">🧭</div><h3>مسیر زندگی</h3><p>برای روشن‌تر کردن ارزش‌ها، هدف‌ها و اولویت‌های شخصی.</p><div class="price">۷۹٬۰۰۰ تومان</div><button class="btn secondary" onclick="comingSoon()">به‌زودی</button></article>
+</div></div></section>
+<section id="bundle"><div class="wrap"><div class="bundle"><div><h2>پکیج کامل خودشناسی</h2><p>دسترسی به هر شش آزمون با قیمت پیشنهادی ۲۹۹٬۰۰۰ تومان</p></div><button class="btn" onclick="comingSoon()">اطلاعات پکیج</button></div></div></section>
+<section id="about" class="about"><div class="wrap about-grid"><div><h2>درباره آینه درون</h2><p>آینه درون فضایی برای کنجکاوی، یادگیری و خوداندیشی است. آزمون‌های این مجموعه با هدف سرگرمی و آموزش عمومی طراحی می‌شوند تا فرصتی برای فکر کردن به خود فراهم کنند.</p></div><div class="notice">توجه: آزمون‌ها ابزار تشخیص روان‌شناختی، پزشکی یا جایگزین مشاوره تخصصی نیستند. قیمت‌ها فعلاً پیشنهادی‌اند و پرداخت آنلاین و ثبت سفارش در این نسخه فعال نشده است.</div></div></section>
+</main>
+<footer><div class="wrap"><strong>آینه درون</strong><p>هر روز، فرصتی برای شناخت بیشتر خودت.</p><p>© تمامی حقوق برای آینه درون محفوظ است.</p></div></footer>
+<div class="modal" id="quizModal" role="dialog" aria-modal="true" aria-labelledby="quizTitle"><div class="dialog"><h2 id="quizTitle">آزمون نمونه شخصیت‌شناسی</h2><p>به هر پرسش، گزینه‌ای را انتخاب کن که بیشتر به تو نزدیک است.</p><form id="quizForm">
+<div class="question"><strong>۱. در زمان آزاد معمولاً کدام را ترجیح می‌دهی؟</strong><label class="option"><input type="radio" name="q1" value="a" required> بودن در جمع دوستان</label><label class="option"><input type="radio" name="q1" value="b"> خلوت و انجام کارهای مورد علاقه</label></div>
+<div class="question"><strong>۲. هنگام روبه‌رو شدن با مسئله‌ای تازه چه می‌کنی؟</strong><label class="option"><input type="radio" name="q2" value="a" required> سریع دست به تجربه می‌زنم</label><label class="option"><input type="radio" name="q2" value="b"> ابتدا فکر و بررسی می‌کنم</label></div>
+<div class="question"><strong>۳. کدام توصیف به تو نزدیک‌تر است؟</strong><label class="option"><input type="radio" name="q3" value="a" required> از تنوع و تغییر انرژی می‌گیرم</label><label class="option"><input type="radio" name="q3" value="b"> آرامش و برنامه مشخص را دوست دارم</label></div>
+<p class="notice">این پرسش‌های کوتاه صرفاً نمونه‌ای نمایشی هستند و نتیجه علمی یا تشخیصی تولید نمی‌کنند.</p><button class="btn" type="submit">ثبت پاسخ‌ها</button> <button class="btn secondary" type="button" onclick="closeQuiz()">بستن</button></form><div id="quizResult" hidden><h3>ممنون از همراهی‌ات 🌷</h3><p>پاسخ‌ها ثبت شدند. گزارش تحلیلی و پرداخت در نسخه فعلی هنوز فعال نیست.</p><button class="btn" onclick="closeQuiz()">پایان</button></div></div></div>
+<script>
+function openQuiz(){document.getElementById('quizModal').classList.add('open');document.getElementById('quizForm').hidden=false;document.getElementById('quizResult').hidden=true}
+function closeQuiz(){document.getElementById('quizModal').classList.remove('open')}
+function comingSoon(){alert('این بخش در حال آماده‌سازی است. پرداخت آنلاین هنوز فعال نشده است.')}
+document.getElementById('quizForm').addEventListener('submit',function(e){e.preventDefault();this.hidden=true;document.getElementById('quizResult').hidden=false});
+document.getElementById('quizModal').addEventListener('click',function(e){if(e.target===this)closeQuiz()});
+</script>
+</body></html>
